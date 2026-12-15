@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "125907423137",
+    "project_id": "help-paws",
+    "storage_bucket": "help-paws.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125907423137:android:cc4e58fd1047ba8b7545e0",
+        "android_client_info": {
+          "package_name": "com.example.help_paws"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "125907423137-v2953ehbs9597a4dk0n2h82ecqdrnhii.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.help_paws",
+            "certificate_hash": "bc47534a46a46fa4af01de160e4598324e834bf3"
+          }
+        },
+        {
+          "client_id": "125907423137-em3ns9hekms2bhb1d9m4sj54je5m3hd1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZGqbnMu4iIyS3LJeCp7Ahfh6OOFSqS1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "125907423137-em3ns9hekms2bhb1d9m4sj54je5m3hd1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
